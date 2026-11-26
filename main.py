@@ -11,11 +11,15 @@ no network, no input.
 
 import os
 
-EXCUSE = (
-    "That flooded cul-de-sac was a shortcut on the map I trust, "
-    "and if the wedding at the lake wanted the whole road, they "
-    "should have sent me an invitation, not a detour."
+MAP_CLAIM = (
+    "That flooded cul-de-sac is a shortcut on the map I trust: "
+    "dry asphalt, zero traffic, three stars."
 )
+BLAME = (
+    "If the lake wedding wanted the whole road, "
+    "it should have invited me, not detoured me."
+)
+EXCUSE = f"{MAP_CLAIM} {BLAME}"
 
 
 def main() -> None:
